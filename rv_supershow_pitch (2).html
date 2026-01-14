@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utah RV SuperShow 2026 Campaign</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #333;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            color: white;
+            padding: 50px 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .header p {
+            font-size: 1.3em;
+            opacity: 0.95;
+        }
+        
+        .opportunity {
+            background: #fff8e7;
+            padding: 40px;
+            border-bottom: 3px solid #f7931e;
+        }
+        
+        .opportunity h2 {
+            color: #ff6b35;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+        
+        .opportunity p {
+            font-size: 1.2em;
+            line-height: 1.8;
+            color: #555;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            background: #f8f9fa;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .stat-number {
+            font-size: 3em;
+            font-weight: bold;
+            color: #ff6b35;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            font-size: 1.1em;
+            color: #666;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 50px;
+        }
+        
+        .section h2 {
+            color: #1e3c72;
+            font-size: 2em;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #ff6b35;
+        }
+        
+        .four-column-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .campaign-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .campaign-card {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid #ff6b35;
+            transition: all 0.3s;
+        }
+        
+        .campaign-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .campaign-card h3 {
+            color: #1e3c72;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+        
+        .campaign-card .budget {
+            background: #ff6b35;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            display: inline-block;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .campaign-card ul {
+            list-style: none;
+            margin-top: 15px;
+        }
+        
+        .campaign-card li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+            color: #555;
+        }
+        
+        .campaign-card li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #ff6b35;
+            font-weight: bold;
+        }
+        
+        .campaign-card p {
+            margin-top: 10px;
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        .results-box {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 15px;
+            border-left: 4px solid #4caf50;
+        }
+        
+        .results-box strong {
+            color: #2e7d32;
+        }
+        
+        .content-creation-section {
+            background: #f8f9fa;
+            padding: 40px;
+            margin: 40px 0;
+            border-radius: 15px;
+        }
+        
+        .content-creation-section h3 {
+            color: #1e3c72;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+        
+        .content-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+        
+        .content-card h4 {
+            color: #ff6b35;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+        }
+        
+        .content-card .price {
+            background: #1e3c72;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            display: inline-block;
+            font-weight: bold;
+            margin-bottom: 15px;
+            font-size: 0.9em;
+        }
+        
+        .content-card ul {
+            list-style: none;
+        }
+        
+        .content-card li {
+            padding: 6px 0;
+            padding-left: 20px;
+            position: relative;
+            color: #555;
+            font-size: 0.95em;
+        }
+        
+        .content-card li:before {
+            content: "📷";
+            position: absolute;
+            left: 0;
+        }
+        
+        .video-list li:before {
+            content: "🎥";
+        }
+        
+        .comparison-section {
+            background: #fff3e0;
+            padding: 40px;
+            margin: 40px 0;
+            border-radius: 15px;
+        }
+        
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 25px;
+        }
+        
+        .comparison-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .comparison-card h4 {
+            font-size: 1.4em;
+            margin-bottom: 20px;
+            color: #1e3c72;
+        }
+        
+        .comparison-card .label {
+            background: #ff6b35;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-size: 0.9em;
+        }
+        
+        .investment-section {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 50px 40px;
+        }
+        
+        .investment-section h2 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        .investment-section > p {
+            text-align: center;
+            font-size: 1.2em;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        
+        .investment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .investment-card {
+            background: rgba(255,255,255,0.95);
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .investment-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        
+        .investment-card .price {
+            font-size: 3.5em;
+            font-weight: bold;
+            color: #ff6b35;
+            margin-bottom: 10px;
+        }
+        
+        .investment-card .package-name {
+            font-size: 1.5em;
+            color: #1e3c72;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .investment-card .breakdown {
+            text-align: left;
+            color: #555;
+            line-height: 1.8;
+            font-size: 0.95em;
+        }
+        
+        .included-box {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .included-box p:first-child {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .included-box p:last-child {
+            font-size: 1.05em;
+            opacity: 0.95;
+            line-height: 1.8;
+        }
+        
+        .cta {
+            background: #ff6b35;
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+        
+        .cta h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        
+        .cta p {
+            font-size: 1.3em;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: white;
+            color: #ff6b35;
+            padding: 20px 50px;
+            font-size: 1.3em;
+            font-weight: bold;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+        
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            border-left: 4px solid #f7931e;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .highlight strong {
+            color: #ff6b35;
+        }
+        
+        .value-prop {
+            background: #e3f2fd;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border-left: 4px solid #2196f3;
+        }
+        
+        .value-prop h3 {
+            color: #1565c0;
+            margin-bottom: 15px;
+        }
+        
+        .value-prop p {
+            color: #555;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Utah RV SuperShow 2026</h1>
+            <p>Complete Digital Marketing Strategy | Spring Show Campaign</p>
+        </div>
+        
+        <div class="opportunity">
+            <h2>The Opportunity</h2>
+            <p>Every month, thousands of Utahns search Google for "buy RV," "RV dealerships," and "RV financing." These are high-intent buyers actively looking to make a purchase. Our comprehensive campaign puts you in front of these ready-to-buy customers at the exact moment they're searching—and keeps you top-of-mind across every digital channel.</p>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">8,400+</div>
+                <div class="stat-label">Monthly searches for RV purchase terms in Utah</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">70%</div>
+                <div class="stat-label">Of RV buyers research online before purchasing</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">3 Weeks</div>
+                <div class="stat-label">Prime window to capture buyer intent</div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2>The Complete Campaign (4 Powerful Channels)</h2>
+                
+                <div class="four-column-grid">
+                    <div class="campaign-card">
+                        <h3>1. Google Search</h3>
+                        <div class="budget">40% of Budget</div>
+                        <p><strong>What it does:</strong> Catches people actively searching to buy an RV right now</p>
+                        <ul>
+                            <li>"Buy RV Utah"</li>
+                            <li>"RV dealerships near me"</li>
+                            <li>"RV financing"</li>
+                            <li>"First time RV buyer"</li>
+                        </ul>
+                        <div class="results-box">
+                            <strong>Expected Results:</strong><br>
+                            400K+ impressions<br>
+                            2,500+ clicks
+                        </div>
+                    </div>
+                    
+                    <div class="campaign-card">
+                        <h3>2. Display Ads</h3>
+                        <div class="budget">17% of Budget</div>
+                        <p><strong>What it does:</strong> Visual banner ads across RV websites, news sites, and outdoor blogs</p>
+                        <ul>
+                            <li>RVTrader, RVUSA, Good Sam</li>
+                            <li>KSL, Deseret News</li>
+                            <li>Outdoor enthusiast sites</li>
+                            <li>Ages 35-70, $60K+ income</li>
+                        </ul>
+                        <div class="results-box">
+                            <strong>Expected Results:</strong><br>
+                            500K+ impressions<br>
+                            2,800+ clicks
+                        </div>
+                    </div>
+                    
+                    <div class="campaign-card">
+                        <h3>3. YouTube & Video</h3>
+                        <div class="budget">17% of Budget</div>
+                        <p><strong>What it does:</strong> Video ads on YouTube and across the web targeting RV enthusiasts</p>
+                        <ul>
+                            <li>Pre-roll on RV review channels</li>
+                            <li>Outdoor adventure content</li>
+                            <li>Travel & lifestyle videos</li>
+                            <li>Programmatic video placements</li>
+                        </ul>
+                        <div class="results-box">
+                            <strong>Expected Results:</strong><br>
+                            250K+ impressions<br>
+                            120K+ video views<br>
+                            60% view rate
+                        </div>
+                    </div>
+                    
+                    <div class="campaign-card">
+                        <h3>4. Social Media</h3>
+                        <div class="budget">27% of Budget</div>
+                        <p><strong>What it does:</strong> Facebook & Instagram ads building excitement and driving registrations</p>
+                        <ul>
+                            <li>Carousel & video ads</li>
+                            <li>Instagram Stories & Reels</li>
+                            <li>Event promotion</li>
+                            <li>Countdown campaigns</li>
+                        </ul>
+                        <div class="results-box">
+                            <strong>Expected Results:</strong><br>
+                            450K+ impressions<br>
+                            7,000+ engagements
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-creation-section">
+                <h3>Content Creation - Your Investment in Fall 2026</h3>
+                <p style="color: #555; margin-bottom: 25px; font-size: 1.1em;">Professional photo and video capture at Spring show to power your Fall marketing (saves $3-5K in production costs)</p>
+                
+                <div class="content-grid">
+                    <div class="content-card">
+                        <h4>Professional Photography</h4>
+                        <div class="price">2 Days On-Site</div>
+                        <p style="margin-bottom: 15px;"><strong>Deliverables:</strong></p>
+                        <ul>
+                            <li>200+ high-res edited images</li>
+                            <li>Raw files included</li>
+                            <li>Full usage rights</li>
+                        </ul>
+                        <p style="margin-top: 15px;"><strong>What We'll Capture:</strong></p>
+                        <ul>
+                            <li>Crowd & excitement shots</li>
+                            <li>Families exploring RVs</li>
+                            <li>RV exteriors & interiors</li>
+                            <li>Dealer interactions</li>
+                            <li>Educational seminars</li>
+                            <li>Kids' activities</li>
+                            <li>Wide venue shots</li>
+                            <li>Detail/feature shots</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="content-card">
+                        <h4>Professional Videography</h4>
+                        <div class="price">2 Days On-Site</div>
+                        <p style="margin-bottom: 15px;"><strong>Deliverables:</strong></p>
+                        <ul class="video-list">
+                            <li>1x 3-min highlight reel (edited)</li>
+                            <li>20-25 short clips (15-30 sec)</li>
+                            <li>B-roll library (1-2 hrs raw)</li>
+                            <li>5-8 customer testimonials</li>
+                            <li>3-5 dealer testimonials</li>
+                            <li>Social-ready formats (9:16, 1:1, 16:9)</li>
+                            <li>Captioned versions</li>
+                            <li>Full usage rights</li>
+                        </ul>
+                        <p style="margin-top: 15px;"><strong>What We'll Film:</strong></p>
+                        <ul class="video-list">
+                            <li>Event energy & excitement</li>
+                            <li>Customer interviews</li>
+                            <li>Dealer testimonials</li>
+                            <li>RV interior tours</li>
+                            <li>Day-in-the-life footage</li>
+                            <li>Educational sessions</li>
+                            <li>Time-lapse of show floor</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="value-prop">
+                    <h3>Why This Matters for Fall 2026</h3>
+                    <p><strong>Instead of stock photos, you'll have REAL footage of YOUR show with REAL people.</strong> This authentic content becomes your entire social media campaign for Fall, plus email marketing visuals, website updates, and exhibitor recruitment materials. You'll save $3-5K in production costs and have proven social proof that drives registrations.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="comparison-section">
+            <h2 style="color: #1e3c72; margin-bottom: 30px;">How We Stack Up to Your 2025 Campaign</h2>
+            
+            <div class="comparison-grid">
+                <div class="comparison-card">
+                    <div class="label">What You Had Before</div>
+                    <h4>2025 Campaign</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 8px 0; color: #555;">• Display: $7,500</li>
+                        <li style="padding: 8px 0; color: #555;">• Video: $7,500</li>
+                        <li style="padding: 8px 0; color: #555;">• Social: $10,000</li>
+                        <li style="padding: 8px 0; color: #555; margin-top: 15px; font-weight: bold;">Total: $25,000</li>
+                    </ul>
+                    <p style="margin-top: 20px; color: #666; font-size: 0.95em;"><strong>Results:</strong> 2.2M impressions, 20K clicks</p>
+                    <p style="margin-top: 10px; color: #d32f2f; font-weight: bold;">Challenge: 76% bounce rate</p>
+                </div>
+                
+                <div class="comparison-card" style="border: 3px solid #ff6b35;">
+                    <div class="label" style="background: #4caf50;">What You're Getting Now</div>
+                    <h4>Our Complete Package</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 8px 0; color: #555;">✓ All your previous channels</li>
+                        <li style="padding: 8px 0; color: #555;">✓ <strong>+ Google Search ads</strong></li>
+                        <li style="padding: 8px 0; color: #555;">✓ <strong>+ Professional content creation</strong></li>
+                        <li style="padding: 8px 0; color: #555;">✓ Better tracking & reporting</li>
+                        <li style="padding: 8px 0; color: #555;">✓ Single point of contact</li>
+                        <li style="padding: 8px 0; color: #555;">✓ Landing page optimization</li>
+                    </ul>
+                    <p style="margin-top: 20px; color: #666; font-size: 0.95em;"><strong>Expected:</strong> 1.6M+ impressions, 12.5K+ clicks</p>
+                    <p style="margin-top: 10px; color: #2e7d32; font-weight: bold;">Goal: Reduce bounce to 60%</p>
+                </div>
+            </div>
+            
+            <div class="highlight" style="margin-top: 30px;">
+                <strong>The Difference:</strong> We're focusing on <em>quality over quantity</em>. While total impressions may be slightly lower, we're adding high-intent Google Search traffic (people actively looking to buy) + professional content creation for Fall. This means better-qualified leads, lower bounce rates, and higher conversion quality—plus reusable content worth $3-5K.
+            </div>
+        </div>
+        
+        <div class="investment-section">
+            <h2>Spring 2026 Investment Options</h2>
+            <p>Choose the level that matches your goals | 3-Week Campaign</p>
+            
+            <div class="investment-grid">
+                <div class="investment-card">
+                    <div class="price">$25K</div>
+                    <div class="package-name">Essential Package</div>
+                    <div class="breakdown">
+                        • Google Search: $10,000<br>
+                        • Display: $4,000<br>
+                        • YouTube/Video: $4,000<br>
+                        • Social: $5,000<br>
+                        • Content Creation: $2,000
+                    </div>
+                    <p style="margin-top: 20px; font-size: 0.9em; color: #666; font-style: italic;">Best for: Conservative approach, focus on digital channels</p>
+                </div>
+                
+                <div class="investment-card" style="border: 3px solid #ff6b35;">
+                    <div class="price">$27.5K</div>
+                    <div class="package-name">Recommended Package</div>
+                    <div class="breakdown">
+                        • Google Search: $12,000<br>
+                        • Display: $5,000<br>
+                        • YouTube/Video: $5,000<br>
+                        • Social: $8,000<br>
+                        • Content Creation: $5,000
+                    </div>
+                    <p style="margin-top: 20px; font-size: 0.9em; color: #666; font-style: italic;">Best for: Maximum impact + full content library for Fall</p>
+                </div>
+                
+                <div class="investment-card">
+                    <div class="price">$30K</div>
+                    <div class="package-name">Domination Package</div>
+                    <div class="breakdown">
+                        • Google Search: $13,000<br>
+                        • Display: $6,000<br>
+                        • YouTube/Video: $5,500<br>
+                        • Social: $9,000<br>
+                        • Content Creation: $6,500
+                    </div>
+                    <p style="margin-top: 20px; font-size: 0.9em; color: #666; font-style: italic;">Best for: Market domination + premium content production</p>
+                </div>
+            </div>
+            
+            <div class="included-box">
+                <p>All packages include:</p>
+                <p>✓ All ad creative & copywriting  ✓ Campaign setup & daily management  ✓ Landing page optimization  ✓ Weekly performance reports  ✓ Real-time dashboard access  ✓ A/B testing  ✓ Post-campaign analysis  ✓ Content team coordination</p>
+            </div>
+        </div>
+        
+        <div class="cta">
+            <h2>Ready to Level Up Your Campaign & Drive Better Results?</h2>
+            <p>Let's capture high-intent RV buyers and create content that powers your Fall campaign</p>
+            <a href="#" class="cta-button">Let's Get Started</a>
+        </div>
+    </div>
+</body>
+</html>
